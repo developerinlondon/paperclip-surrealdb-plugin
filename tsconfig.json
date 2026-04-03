@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "paths": {
+      "@paperclipai/plugin-sdk": ["../paperclip/packages/plugins/sdk/dist"],
+      "@paperclipai/shared": ["../paperclip/packages/shared/dist"],
+      "@paperclipai/shared/*": ["../paperclip/packages/shared/dist/*"]
+    }
+  },
+  "include": ["src/**/*"]
+}

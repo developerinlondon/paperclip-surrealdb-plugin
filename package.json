@@ -1,0 +1,14 @@
+{
+  "name": "@eda/paperclip-surrealdb-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "esbuild": "^0.28.0",
+    "typescript": "^5.9.3"
+  }
+}
